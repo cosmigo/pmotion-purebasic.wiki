@@ -1,0 +1,82 @@
+##################################################
+#  Cosmigo Pro Motion PureBasic Wiki             #
+#  https://github.com/tajmone/pmotion-purebasic  #
+##################################################
+
+# Set Git's default behaviour to text-files autodetection, in case users don't
+# have `core.autocrlf` set:
+* text=auto
+
+
+## Shell Scripts
+################
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+*.sh    text eol=lf
+
+
+## Web-Related Files
+####################
+*.htm       text
+*.html      text
+*.css       text
+*.css.map   text
+*.js        text
+
+
+## AsciiDoc Sources & Assets
+############################
+*.ad         text
+*.adoc       text
+*.asciidoc   text
+*.csv        text
+*.haml       text
+*.rb         text eol=lf
+
+
+## Documentation Files
+######################
+*.docx       binary
+*.markdown   text
+*.md         text
+*.odt        binary
+*.pdf        binary
+*.txt        text
+COPYING      text
+LICENSE      text
+*LICENSE*    text
+
+
+## Repository Configuration
+###########################
+.editorconfig    text eol=lf
+.gitlab-ci.yml   text eol=lf
+.travis.yml      text eol=lf
+.gitattributes   text eol=lf
+.gitconfig       text eol=lf
+.gitignore       text eol=lf
+.gitmodules      text eol=lf
+
+
+## Archives
+###########
+*.7z    binary
+*.gz    binary
+*.jar   binary
+*.rar   binary
+*.tar   binary
+*.zip   binary
+
+
+## Image & Graphics Files
+#########################
+*.bmp    binary
+*.gif    binary
+*.jpg    binary
+*.jpeg   binary
+*.png    binary
+*.svgz   binary
+*.wbmp   binary
+*.webp   binary
+
+# EOF #
